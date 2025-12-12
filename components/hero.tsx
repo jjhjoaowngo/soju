@@ -38,9 +38,9 @@ export function Hero() {
   const defaultInfo = {
     greeting: "안녕하세요,",
     name: "조주해",
-    title: "단국대 교수입니다",
-    description: "프롭테크 기술로 부동산 시장을 분석합니다.",
-    profileImage: "/uploads/hero-profile-1761477237286.png",
+    title: "부동산경영학과 72242090",
+    description: "시행사 5년차이며 현재 개발기획팀에서 근무하고 있습니다.",
+    profileImage: "/uploads/hero-profile-1765511071768.jpg",
     backgroundImage: "",
     backgroundVideo: "",
     backgroundOpacity: 0.1,

@@ -99,12 +99,12 @@ export function About() {
     title: "소개",
     subtitle: "당신의 전문성과 열정을 소개해주세요.",
     background: {"image":"","video":"","color":"","opacity":0.1},
-    experienceCards: [{"icon":"briefcase","title":"회사명","period":"2020 - 현재","description":"직무 및 역할"},{"icon":"graduation","title":"학교명","period":"2016 - 2020","description":"전공 및 학위"},{"icon":"award","title":"자격증/수상","period":"2021","description":"설명을 입력하세요"}],
-    skills: [{"icon":"code","title":"프론트엔드 개발","description":"React, TypeScript, Next.js를 활용한 모던 웹 개발"},{"icon":"database","title":"백엔드 개발","description":"Node.js, Python, 데이터베이스 설계 및 구현"},{"icon":"palette","title":"UI/UX 디자인","description":"사용자 중심의 인터페이스 디자인"}],
+    experienceCards: [{"icon":"briefcase","title":"(주)경복","period":"2025.04 - 현재","description":"부동산개발본부 개발기획팀"},{"icon":"briefcase","title":"(주)티아모","period":"2021.10 - 2025.04","description":"부동산개발사업부"},{"icon":"graduation","title":"단국대학교 부동산 건설대학원","period":"2024.09 - 현재","description":"부동산경영학과"},{"icon":"graduation","title":"단국대학교","period":"2016.03 - 2020.08","description":"녹지조경학과"}],
+    skills: [{"icon":"lineChart","title":"부동산 개발사업 관리","description":"사업 전 과정(인허가, 사업관리, 준공, 입주)의 실무 관리 및 협의 업무 수행"},{"icon":"barChart","title":"분양 및 입주 운영 관리","description":"계약, 임대, 입주 등 운영 단계 실무 대응 및 고객 관리"},{"icon":"target","title":"사업비 정산 및 리스크 관리","description":"사업비, 신탁계정대, CF 등 자금 흐름 관리 및 리스크 조율"}],
     storyTitle: "나의 이야기",
-    story: ["저는 기술을 통해 사람들의 삶을 더 편리하고 의미 있게 만드는 일에 열정을 가지고 있습니다.","다양한 프로젝트를 통해 문제 해결 능력과 창의적인 사고를 키워왔으며, 팀원들과의 협업을 통해 함께 성장하는 가치를 배웠습니다.","앞으로도 지속적인 학습과 도전을 통해 더 나은 개발자가 되기 위해 노력하겠습니다."],
+    story: ["저는 부동산 개발과 운영 업무를 통해 현장의 문제를 정확하게 파악하고 해결하는 실무자로 성장해왔습니다. 프로젝트 초기 단계부터 준공 및 입주까지 경험하며, 일의 시작과 끝을 책임지는 과정에서 제 역할의 의미를 크게 느껴왔습니다.","여러 프로젝트를 수행하며 사업비, 공정, 정산 등 수치 기반의 관리 능력과 다양한 이해관계자와 협업하는 조율 능력을 키워왔습니다.","앞으로도 더 다양한 부동산 개발을 경험하고 도전하며 지속적으로 성장하는 전문가가 되고자 합니다."],
     storyImage: "",
-    hobbies: ["📚 독서","☕ 카페 투어","🎨 전시회 관람","✈️ 여행"]
+    hobbies: ["🍳 요리","🏕️ 캠핑","🧘 필라테스","🎵 노래부르기","☕ 조주하기"]
   }
   
   const [aboutInfo, setAboutInfo] = useState(defaultInfo)
